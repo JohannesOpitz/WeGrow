@@ -1,0 +1,2 @@
+# WeGrow
+Studienarbeit :)
