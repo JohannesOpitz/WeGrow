@@ -1,0 +1,20 @@
+1. sensor/klima: die Luft
+temp: Lufttemperatur in °C
+rh: Luftfeuchtigkeit in %
+Beides ist null, bis der SHT31 am anderen ESP32 läuft.
+
+2. sensor/wasser: die fertigen Werte, die du später anzeigst
+wtemp: Wassertemperatur, 20,4 °C
+level_cm: Wasserstand in cm (stimmt erst mit deinem Tankmaß)
+ph: pH-Wert, 6,4 (noch unkalibriert)
+ec: Nährstoffgehalt in mS/cm, 0,49 (noch unkalibriert)
+
+3. sensor/roh: die Rohwerte direkt von den Sensoren
+ph_mv und ec_mv: gemessene Spannung in Millivolt
+abstand_mm: Abstand vom Ultraschallsensor zur nächsten Fläche
+Daraus berechnet der ESP32 die Werte in wasser. Du brauchst sie zum Kalibrieren und zur Fehlersuche.
+
+4. status: der Zustand des ESP32
+rssi: WLAN-Stärke. -63 ist gut, ab etwa -80 wird es wackelig.
+fw: Version deines Programms
+uptime: Sekunden seit dem Start
